@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 8 Exercises</title>
+</head>
+
+<body>
+  <script>
+    const basketballProduct = {
+      price: 2095,
+      name: 'baseball',
+      'delivery-time': '3 days',
+    };
+
+    basketballProduct.price += 500;
+    console.log(basketballProduct);
+    console.log(basketballProduct['delivery-time'])
+
+    function comparePrice(product1, product2) {
+      if (productA.price < productB.price) {
+        return product1;
+      } else {
+        return product2;
+      }
+    }
+
+    let productA = { name: 'basketball', price: 2595 }
+    let productB = { name: 'soccer ball', price: 1955 }
+
+    console.log(comparePrice(productA, productB));
+
+    function isSameProduct(product1, product2) {
+      if (productC === productD) {
+        return true;
+      } else {
+        return false;
+      }
+    }
+
+    let productC = { name: 'basketball', price: 2595 }
+    let productD = { name: 'soccer ball', price: 1955 }
+    console.log(isSameProduct(productC, productD));
+
+
+  </script>
+</body>
+
+</html>

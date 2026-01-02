@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 7 on Functions</title>
+</head>
+
+<body>
+  <script>
+    // function convertToFahrenheit(celsius) {
+    //   let fahrenheit = (celsius * 9 / 5) + 32;
+    //   return fahrenheit;
+    // }
+
+
+    // console.log(convertToFahrenheit(25));
+
+    // function convertToCelcius(fahrenheit) {
+    //   let Celsius = (fahrenheit - 32) * 5 / 9;
+    //   return Celsius;
+    // }
+
+    // console.log(convertToCelcius(86));
+
+    // function convertTemperature(degrees, unit) {
+    //   if (unit === 'C') {
+    //     return convertToFahrenheit(degrees);
+    //   } else if (unit === 'F') {
+    //     return convertToCelcius(degrees);
+    //   }
+    // }
+
+
+    // console.log(convertTemperature(25, 'C'));
+    // console.log(convertTemperature(86, 'F'));
+
+
+    function convertLength(length, from, to) {
+      if (from === 'miles' && to === 'km') {
+        return (length * 1.6) + 'km';
+      } else if (from === 'km' && to === 'miles') {
+        return (length / 1.6) + 'miles';
+      } else if (from === to) {
+        return length + '' + to;
+      }
+    }
+
+    console.log(convertLength(50, 'miles', 'km'));
+    console.log(convertLength(32, 'km', 'miles'));
+    console.log(convertLength(50, 'km', 'km'));
+  </script>
+
+</body>
+
+</html>

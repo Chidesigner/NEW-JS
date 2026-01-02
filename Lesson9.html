@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 9 Exercises</title>
+</head>
+
+<body>
+  <button class="js-nine-a-button">9a</button>
+  <button class="js-nine-b-button">9b</button>
+  <p></p>
+  <button onclick="
+   document.querySelector('.js-display').innerHTML = 'You chose: heads';
+  ">Heads</button>
+
+  <button onclick="
+    document.querySelector('.js-display').innerHTML = 'You chose: tails';
+  ">Tails</button>
+  <p class="js-display"></p>
+
+  <input type="text" placeholder="Name" class="js-name-finder" onkeydown="
+  enterKey(event);
+  ">
+  <button onclick="
+  whatIsYourName();
+  ">Submit</button>
+  <p class="js-name"></p>
+
+  <script>
+    console.log(document.querySelector('button'));
+    document.querySelector('.js-nine-b-button').innerHTML = '9b done!'
+
+    function whatIsYourName() {
+      const NameFinder = document.querySelector('.js-name-finder');
+
+      let YourName = NameFinder.value;
+
+      document.querySelector('.js-name').innerHTML = `Your name is: ${YourName}`;
+    }
+
+    function enterKey(event) {
+      if (event.key === 'Enter') {
+        whatIsYourName();
+      };
+    }
+  </script>
+</body>
+
+</html>
